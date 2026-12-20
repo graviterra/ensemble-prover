@@ -27,7 +27,7 @@ research into alternative approaches in a local workspace.
 | :---: | :---: | :---: |
 | [With saved solutions](#results) | Inspectable statements and proofs | MIT · Version 1.19 |
 
-Cumulative across models · October 7, 2026 · Research preview
+Cumulative across runs · PutnamBench listing dated November 9, 2026 · Research preview
 
 The screenshots show the actual interface with illustrative example records.
 Click an image to view it at full size.
@@ -273,15 +273,15 @@ examples covering natural language, campaigns, research, and sweeps, see the
 
 ## Results
 
-**672 distinct Putnam problems with saved solutions**, accumulated across models,
-configurations, and budgets as of October 7, 2026.
+**672 of 672 problems solved** in PutnamBench’s Lean with answer track.
+The benchmark supplies the answer. Ensemble Prover produces the proof.
 
-This is a cumulative archive, not a controlled benchmark solve rate. Individual
-artifacts retain their verification and axiom records. See the results guide
-for problem identifiers, evaluation scope, and independent verification status.
+The [November 9, 2026 listing](https://trishullab.github.io/PutnamBench/leaderboard.html#leanWithAnswer:~:text=Ensemble%20Prover%20%28Claude%20Code%2C%20Codex%2C%20APIs%29)
+counts each problem once across models, runs and budgets. It does not measure the
+chance of success in a single attempt.
 
-[Results and evaluation scope →](docs/RESULTS.md) ·
-[PutnamBench leaderboard](https://trishullab.github.io/PutnamBench/leaderboard.html)
+[See the results by year and how proofs are checked →](docs/RESULTS.md) ·
+[See the 672 problems by model](https://www.graviterra.org/ensemble-prover#ep-overview)
 
 Our Putnam evaluation uses the formalized problems provided by
 [PutnamBench](https://github.com/trishullab/PutnamBench). We thank its authors
